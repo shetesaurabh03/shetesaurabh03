@@ -37,11 +37,9 @@ Data modeling · ETL/ELT · Python · SQL · Analytics engineering · Data wareh
 
 ## 📫 Connect with Me
 
+- Email: [shetesaurabh.03@gmail.com](mailto:shetesaurabh.03@gmail.com)
+- LinkedIn: [Saurabh Shete](https://www.linkedin.com/in/saurabh-shete/)
 - GitHub: [@shetesaurabh03](https://github.com/shetesaurabh03)
-- LinkedIn: Add your LinkedIn profile URL
-- Portfolio: Add your portfolio URL
-- Email: Add your preferred contact email
-
 ---
 
 ⭐ Explore my repositories to see projects involving data engineering, analytics, machine learning, NLP, and visualization.
